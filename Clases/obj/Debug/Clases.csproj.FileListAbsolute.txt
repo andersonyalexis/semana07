@@ -1,0 +1,12 @@
+C:\Users\UCC20300\source\repos\Semana07_EstDat\Clases\bin\Debug\Clases.dll
+C:\Users\UCC20300\source\repos\Semana07_EstDat\Clases\bin\Debug\Clases.pdb
+C:\Users\UCC20300\source\repos\Semana07_EstDat\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\UCC20300\source\repos\Semana07_EstDat\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\UCC20300\source\repos\Semana07_EstDat\Clases\obj\Debug\Clases.dll
+C:\Users\UCC20300\source\repos\Semana07_EstDat\Clases\obj\Debug\Clases.pdb
+C:\Users\UCC20318\Downloads\Semana07_EstDat\Semana07_EstDat\Clases\bin\Debug\Clases.dll
+C:\Users\UCC20318\Downloads\Semana07_EstDat\Semana07_EstDat\Clases\bin\Debug\Clases.pdb
+C:\Users\UCC20318\Downloads\Semana07_EstDat\Semana07_EstDat\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\UCC20318\Downloads\Semana07_EstDat\Semana07_EstDat\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\UCC20318\Downloads\Semana07_EstDat\Semana07_EstDat\Clases\obj\Debug\Clases.dll
+C:\Users\UCC20318\Downloads\Semana07_EstDat\Semana07_EstDat\Clases\obj\Debug\Clases.pdb
